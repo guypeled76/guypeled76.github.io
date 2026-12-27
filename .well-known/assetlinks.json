@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.playmate",
+    "sha256_cert_fingerprints": ["B1:CC:C7:10:F5:22:FF:6C:C0:F8:01:6F:01:8B:8C:EE:54:DA:4C:FB:DC:02:E7:FE:91:AA:4C:75:D7:79:AC:B8"]
+  }
+}]
